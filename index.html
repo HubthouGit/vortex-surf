@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="google" content="notranslate">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#02040a"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Vortex Surf: Tunnel Rush</title><!-- v44: even more polish; v43: more polish; v42: v41 polish pass; v41: final tweak pass + sequel teaser; v57 EXIT + BACK: league/weather tweaks + final share polish; v39 RC: rival league + weather variants + release polish/how to play; v38: weekly contracts + ship abilities + custom track codes; v37: menu hub + replay highlights + touch/accessibility; v36: rival racers + dynamic tunnel events + Boss Rush/Arcade Cup; v35: Track 12 Dawn Relay + local leaderboard/pilot profile + controller/practice; v34: New Game+ remix + ship skins/customisation + challenge modes; v33: achievements/trophy cabinet + ghost racer/time-trial medals + photo mode/share card; v32: Horizon Warden true final boss + endless mode/records + save export/import + performance pass; v31: Void Reaper ship + Event Horizon track 11 + story cinematics + sound/haptics; v30: track artwork cards + victory/crash cinematics + gameplay polish; v29: matching menu backdrop + ship hero portraits + cinematic boss intro cards; v28: cinematic Apex Razor preload key art + animated title/loading sequence; v27: lifted exposure + richer blended colour palette; v26: darker, more realistic film grade/materials; v25: cinematic space-opera film grade/materials/UI; v24: 3D protruding panels + shadows; v23 load-screen music; v22 dark minimal techno 130bpm per tunnel/boss; v21 speed lighting; v20 per-track themes; v19 flickering screens + sparks; v18 steam jets; v17 sporadic panel layout; v16 notranslate + external-error filter; v15 bug-fix pass + cyberpunk rusted-steel tunnel panel textures (rivets, vents, pipes) -->
+<title>Vortex Surf: Tunnel Rush</title><!-- v44: even more polish; v43: more polish; v42: v41 polish pass; v41: final tweak pass + sequel teaser; v58 CREDITS + BACK EVERYWHERE: league/weather tweaks + final share polish; v39 RC: rival league + weather variants + release polish/how to play; v38: weekly contracts + ship abilities + custom track codes; v37: menu hub + replay highlights + touch/accessibility; v36: rival racers + dynamic tunnel events + Boss Rush/Arcade Cup; v35: Track 12 Dawn Relay + local leaderboard/pilot profile + controller/practice; v34: New Game+ remix + ship skins/customisation + challenge modes; v33: achievements/trophy cabinet + ghost racer/time-trial medals + photo mode/share card; v32: Horizon Warden true final boss + endless mode/records + save export/import + performance pass; v31: Void Reaper ship + Event Horizon track 11 + story cinematics + sound/haptics; v30: track artwork cards + victory/crash cinematics + gameplay polish; v29: matching menu backdrop + ship hero portraits + cinematic boss intro cards; v28: cinematic Apex Razor preload key art + animated title/loading sequence; v27: lifted exposure + richer blended colour palette; v26: darker, more realistic film grade/materials; v25: cinematic space-opera film grade/materials/UI; v24: 3D protruding panels + shadows; v23 load-screen music; v22 dark minimal techno 130bpm per tunnel/boss; v21 speed lighting; v20 per-track themes; v19 flickering screens + sparks; v18 steam jets; v17 sporadic panel layout; v16 notranslate + external-error filter; v15 bug-fix pass + cyberpunk rusted-steel tunnel panel textures (rivets, vents, pipes) -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@600;700&display=swap');
 
@@ -4244,7 +4244,7 @@ setInterval(()=>{
   const pilot=document.getElementById('hub-pilot');
   if(pilot)pilot.appendChild(shareBtn);
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v40 FINAL · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v40 FINAL · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v41 tweak pass + sequel teaser =====
@@ -4279,7 +4279,7 @@ setInterval(()=>{
   btn.onclick=()=>sequel.classList.remove('hidden');
   const pilot=document.getElementById('hub-pilot');if(pilot)pilot.appendChild(btn);
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v41 FINAL+ · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v41 FINAL+ · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v42 polish pass =====
@@ -4306,7 +4306,7 @@ setInterval(()=>{
     if(document.hidden&&state==='play'&&!paused&&typeof togglePause==='function')togglePause();
   });
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v42 POLISHED · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v42 POLISHED · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v43 more polish =====
@@ -4333,7 +4333,7 @@ setInterval(()=>{
     return r;
   };
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v43 POLISHED+ · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v43 POLISHED+ · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v44 even more polish =====
@@ -4349,7 +4349,7 @@ setInterval(()=>{
   `;
   document.head.appendChild(style);
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v45 STEERING FIX · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v45 STEERING FIX · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v46 performance + steering robustness =====
@@ -4394,8 +4394,8 @@ setInterval(()=>{
   addEventListener('pointerup',endSteer,{passive:true});
   addEventListener('pointercancel',endSteer,{passive:true});
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v46'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v46'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v47 landscape menu fix =====
@@ -4422,8 +4422,8 @@ setInterval(()=>{
   `;
   document.head.appendChild(style);
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v47'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v47'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v48 ability button right side =====
@@ -4446,8 +4446,8 @@ setInterval(()=>{
   `;
   document.head.appendChild(style);
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v48'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v48'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v49 fullscreen on launch =====
@@ -4476,8 +4476,8 @@ setInterval(()=>{
   // Also try immediately in case the browser allows it (installed/PWA).
   goFullscreen();
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v49'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v49'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v50 fullscreen fix: retry every gesture + visible button =====
@@ -4515,8 +4515,8 @@ setInterval(()=>{
   document.addEventListener('webkitfullscreenchange',sync);
   sync();
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v50'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v50'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v51 fullscreen launch gate =====
@@ -4543,8 +4543,8 @@ setInterval(()=>{
   gate.addEventListener('click',launch);
   addEventListener('keydown',function k(){launch();removeEventListener('keydown',k);});
   const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v51'))credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits&&credits.textContent.includes('v51'))credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v52 prototype launcher =====
@@ -4558,7 +4558,7 @@ setInterval(()=>{
     race.appendChild(b);
   }
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v53 smooth replay playback =====
@@ -4572,7 +4572,7 @@ setInterval(()=>{
     hs.forEach(h=>{const im=new Image();im.src=h.img;});
   }catch(e){}
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v54 replay screen fits viewport =====
@@ -4592,7 +4592,7 @@ setInterval(()=>{
   }`;
   document.head.appendChild(style);
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v55 all packs: dynamic res, FPS, wake lock, PWA manifest, adaptive music =====
@@ -4630,7 +4630,7 @@ setInterval(()=>{
     const meta=document.createElement('meta');meta.name='mobile-web-app-capable';meta.content='yes';document.head.appendChild(meta);
   }catch(e){}
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v56 sprite bake cache =====
@@ -4649,7 +4649,7 @@ setInterval(()=>{
     x.fillStyle=g;x.fillRect(0,0,w,h);
   });
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
 // ===== v57 exit + universal back =====
@@ -4701,9 +4701,68 @@ setInterval(()=>{
     back.style.display=(!busy&&other)?'block':'none';
     exit.style.display=(!busy&&titleVisible&&!other)?'block':'none';
   }
-  setInterval(refresh,250);refresh();
+  refresh();
   const credits=document.querySelector('.music-credits');
-  if(credits)credits.textContent='360° TUNNEL RUN · v57 EXIT + BACK · DESIGNED BY NEIL · BUILT WITH MONTY';
+  if(credits)credits.textContent='360° TUNNEL RUN · v58 CREDITS + BACK EVERYWHERE · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+})();
+
+// ===== v58 credits + back on every page/submenu =====
+(function(){
+  const credit='360° TUNNEL RUN · v58 · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
+  document.querySelectorAll('.music-credits').forEach(el=>el.textContent=credit);
+  const back=document.getElementById('btn-universal-back');
+  const exit=document.getElementById('btn-exit-game');
+  if(!back)return;
+  back.style.zIndex='9850';
+  function visible(el){
+    if(!el)return false;
+    const cs=getComputedStyle(el);
+    return !el.classList.contains('hidden')&&cs.display!=='none'&&cs.visibility!=='hidden'&&+cs.opacity!==0;
+  }
+  function anyOverlay(){
+    const sels=['[id$="-screen"]','#manga','#boss-intro','#end-cine','#replay-screen',
+      '[id$="-panel"]','[id$="-overlay"]','[id$="-modal"]','.overlay','.modal'];
+    for(const sel of sels){
+      for(const el of document.querySelectorAll(sel)){
+        if(['title-screen','exit-screen'].includes(el.id))continue;
+        if(visible(el))return true;
+      }
+    }
+    // dynamic submenus: visible fixed panels containing a close button
+    for(const btn of document.querySelectorAll('[id$="-close"]')){
+      let el=btn;
+      for(let i=0;i<5&&el;i++){el=el.parentElement;if(el&&visible(el)&&getComputedStyle(el).position==='fixed')return true;}
+    }
+    return false;
+  }
+  function refresh58(){
+    const title=document.getElementById('title-screen');
+    const titleVisible=visible(title);
+    const gate=document.getElementById('launch-gate');
+    const pre=document.getElementById('preload');
+    const busy=visible(gate)||(visible(pre)&&!pre.classList.contains('done'));
+    const playing=(typeof state!=='undefined'&&state==='play'&&!(typeof paused!=='undefined'&&paused));
+    const overlay=anyOverlay();
+    back.style.display=(!busy&&(overlay||(!titleVisible&&!playing)))?'block':'none';
+    if(exit)exit.style.display=(!busy&&titleVisible&&!overlay)?'block':'none';
+  }
+  back.onclick=()=>{
+    try{
+      document.querySelectorAll('[id$="-screen"],#manga,#boss-intro,#end-cine,#replay-screen,[id$="-panel"],[id$="-overlay"],[id$="-modal"],.overlay,.modal').forEach(el=>{
+        if(el.id==='title-screen'||el.id==='exit-screen')return;
+        el.classList.add('hidden');el.style.display='';
+      });
+      document.querySelectorAll('[id$="-close"]').forEach(btn=>{
+        let el=btn;
+        for(let i=0;i<5&&el;i++){el=el.parentElement;if(el&&getComputedStyle(el).position==='fixed'){el.classList.add('hidden');el.style.display='';break;}}
+      });
+      if(typeof goHome==='function')goHome();
+      const title=document.getElementById('title-screen');
+      if(title){title.classList.remove('hidden');title.style.display='';}
+      refresh58();
+    }catch(e){}
+  };
+  setInterval(refresh58,200);refresh58();
 })();
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});</script></body>
