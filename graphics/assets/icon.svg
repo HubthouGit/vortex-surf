@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Vortex Surf</title>
+  <desc id="desc">A cyan and gold vortex surrounding a swept-wing racer</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#172b3c"/>
+      <stop offset="0.52" stop-color="#080e1b"/>
+      <stop offset="1" stop-color="#02040a"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9f6ff"/>
+      <stop offset="0.45" stop-color="#37d5e8"/>
+      <stop offset="1" stop-color="#5267ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a3c"/>
+      <stop offset="0.55" stop-color="#ffd28a"/>
+      <stop offset="1" stop-color="#fff3c4"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="92" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="194" fill="none" stroke="#37d5e8" stroke-width="12" opacity="0.22"/>
+  <circle cx="256" cy="256" r="164" fill="none" stroke="url(#cyan)" stroke-width="22" stroke-dasharray="310 70 110 90" stroke-linecap="round" filter="url(#glow)" transform="rotate(-28 256 256)"/>
+  <circle cx="256" cy="256" r="119" fill="none" stroke="url(#gold)" stroke-width="13" stroke-dasharray="190 55 90 65" stroke-linecap="round" filter="url(#glow)" transform="rotate(38 256 256)"/>
+  <circle cx="256" cy="256" r="70" fill="#02040a" stroke="#ffd28a" stroke-width="8"/>
+  <path d="M104 302 L218 244 L256 218 L294 244 L408 302 L326 302 L256 270 L186 302 Z" fill="#d9f5fa" stroke="#37d5e8" stroke-width="5" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M218 244 L256 218 L294 244 L256 258 Z" fill="#1b2c3a"/>
+  <circle cx="190" cy="278" r="13" fill="#b9f6ff" filter="url(#glow)"/>
+  <circle cx="322" cy="278" r="13" fill="#b9f6ff" filter="url(#glow)"/>
+  <path d="M154 370 L256 326 L358 370 L314 370 L256 348 L198 370 Z" fill="url(#gold)" opacity="0.9"/>
+</svg>

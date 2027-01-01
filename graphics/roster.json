@@ -1,0 +1,62 @@
+[
+  {
+    "file": "ship-apex-razor.png",
+    "category": "ship",
+    "name": "Apex Razor",
+    "brief": "Balanced factory interceptor: charcoal bevelled armour, cyan engine cores, swept-wing silhouette, cinematic neon tunnel."
+  },
+  {
+    "file": "ship-solar-manta.png",
+    "category": "ship",
+    "name": "Solar Manta",
+    "brief": "Longer-hover solar manta: burnished gold and ivory armour, amber engines, graceful wide wings, cinematic solar tunnel."
+  },
+  {
+    "file": "ship-phantom-fang.png",
+    "category": "ship",
+    "name": "Phantom Fang",
+    "brief": "Sharper-steering phantom interceptor: dark violet stealth hull, sharp forward blades, subtle magenta engine light, cinematic tunnel."
+  },
+  {
+    "file": "ship-void-reaper.png",
+    "category": "ship",
+    "name": "Void Reaper",
+    "brief": "Faster-overdrive void reaper: black armour, crimson and violet energy, aggressive swept silhouette, cinematic event-horizon tunnel."
+  },
+  {
+    "file": "boss-cinder-maw.png",
+    "category": "boss",
+    "name": "Cinder Maw",
+    "brief": "Cinder Maw boss: a mechanical magma predator with orange furnace cracks and dark armoured jaws inside a glowing conduit."
+  },
+  {
+    "file": "boss-void-sentry.png",
+    "category": "boss",
+    "name": "Void Sentry",
+    "brief": "Void Sentry boss: a silver-blue geometric sentinel with a cold core and rotating orbital rings in a dark tunnel."
+  },
+  {
+    "file": "boss-crimson-hydra.png",
+    "category": "boss",
+    "name": "Crimson Hydra",
+    "brief": "Crimson Hydra boss: a mechanical multi-armed hydra with red armour plates and crimson energy coils around a grid tunnel."
+  },
+  {
+    "file": "boss-solar-tyrant.png",
+    "category": "boss",
+    "name": "Solar Tyrant",
+    "brief": "Solar Tyrant boss: a monumental gold-and-ivory mechanical solar monarch with radiant rings and amber core."
+  },
+  {
+    "file": "boss-null-emperor.png",
+    "category": "boss",
+    "name": "Null Emperor",
+    "brief": "Null Emperor boss: a violet-black cosmic mechanical sovereign with a hollow eye, orbital shards and an event-horizon backdrop."
+  },
+  {
+    "file": "boss-horizon-warden.png",
+    "category": "boss",
+    "name": "Horizon Warden",
+    "brief": "Horizon Warden true final boss: a huge gold-and-cyan guardian wrapped around a luminous event horizon, imposing final-arena concept."
+  }
+]
