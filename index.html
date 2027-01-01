@@ -4450,35 +4450,8 @@ setInterval(()=>{
   if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
-// ===== v49 fullscreen on launch =====
-(function(){
-  let tried=false;
-  function goFullscreen(){
-    if(document.fullscreenElement)return;
-    const el=document.documentElement;
-    const req=el.requestFullscreen||el.webkitRequestFullscreen;
-    if(!req)return;
-    try{
-      const p=req.call(el,{navigationUI:'hide'});
-      if(p&&p.catch)p.catch(()=>{try{const q=req.call(el);if(q&&q.catch)q.catch(()=>{});}catch(e){}});
-      if(screen.orientation&&screen.orientation.lock){
-        setTimeout(()=>{try{const l=screen.orientation.lock('landscape');if(l&&l.catch)l.catch(()=>{});}catch(e){}},350);
-      }
-    }catch(e){}
-  }
-  // Browsers block fullscreen before a user gesture, so arm it on the
-  // very first tap/click/keypress (usually the preload skip tap).
-  const arm=()=>{if(tried)return;tried=true;goFullscreen();};
-  addEventListener('pointerdown',arm,{capture:true});
-  addEventListener('touchend',arm,{capture:true,passive:true});
-  addEventListener('keydown',arm,{capture:true});
-  addEventListener('click',arm,{capture:true});
-  // Also try immediately in case the browser allows it (installed/PWA).
-  goFullscreen();
-  const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v49'))credits.textContent='360° TUNNEL RUN · v61 POLISH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
-})();
+// ===== v49 fullscreen behaviour consolidated in v62 =====
+// Fullscreen is requested only by an explicit Full screen/Launch control.
 
 // ===== v50 fullscreen fix: retry every gesture + visible button =====
 (function(){
@@ -4507,10 +4480,7 @@ setInterval(()=>{
   }
   btn.addEventListener('click',e=>{e.stopPropagation();go();});
   btn.addEventListener('pointerdown',e=>e.stopPropagation());
-  // Retry on every gesture until fullscreen actually engages.
-  addEventListener('pointerdown',go,{capture:true});
-  addEventListener('touchend',go,{capture:true,passive:true});
-  addEventListener('keydown',go,{capture:true});
+  // Fullscreen is intentionally not requested on unrelated menu gestures.
   document.addEventListener('fullscreenchange',sync);
   document.addEventListener('webkitfullscreenchange',sync);
   sync();
@@ -4519,33 +4489,8 @@ setInterval(()=>{
   if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
 })();
 
-// ===== v51 fullscreen launch gate =====
-(function(){
-  if(document.fullscreenElement)return;
-  const style=document.createElement('style');
-  style.textContent=`#launch-gate{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(ellipse at center,rgba(10,16,28,.55),rgba(2,4,10,.92));color:#fff;text-align:center;padding:24px;cursor:pointer}#launch-gate .lg-title{font:900 clamp(28px,7vw,54px) Orbitron,sans-serif;letter-spacing:.14em;color:#ffd98a;text-shadow:0 0 24px rgba(255,190,80,.45)}#launch-gate .lg-sub{font:700 clamp(13px,3vw,17px) Orbitron,sans-serif;letter-spacing:.22em;color:#cfe8ff}#launch-gate .lg-btn{margin-top:8px;border-radius:999px;padding:14px 28px;font:900 15px Orbitron,sans-serif;letter-spacing:.1em;background:linear-gradient(180deg,#ffe9b0,#f5b942);color:#201404;border:0;box-shadow:0 8px 28px rgba(245,185,66,.35)}`;
-  document.head.appendChild(style);
-  const gate=document.createElement('div');
-  gate.id='launch-gate';
-  gate.innerHTML='<div class="lg-title">VORTEX SURF</div><div class="lg-sub">TAP TO LAUNCH FULLSCREEN</div><button class="lg-btn" type="button">⛶ LAUNCH</button>';
-  document.body.appendChild(gate);
-  function launch(e){
-    if(e)e.stopPropagation();
-    const el=document.documentElement;
-    const req=el.requestFullscreen||el.webkitRequestFullscreen;
-    if(req){try{const p=req.call(el);if(p&&p.catch)p.catch(()=>{});}catch(err){}}
-    if(screen.orientation&&screen.orientation.lock){
-      setTimeout(()=>{try{const l=screen.orientation.lock('landscape');if(l&&l.catch)l.catch(()=>{});}catch(err){}},350);
-    }
-    gate.remove();
-  }
-  gate.addEventListener('pointerdown',launch);
-  gate.addEventListener('click',launch);
-  addEventListener('keydown',function k(){launch();removeEventListener('keydown',k);});
-  const credits=document.querySelector('.music-credits');
-  if(credits&&credits.textContent.includes('v51'))credits.textContent='360° TUNNEL RUN · v61 POLISH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
-  if(credits&&credits.textContent.includes('VS2'))credits.textContent='OPEN VORTEX · VS2 ALPHA v9 FULLSCREEN LAUNCH · DESIGNED BY NEIL · BUILT WITH MONTY ON META, GROK, CLAUDE, CHATGPT & GEMINI';
-})();
+// ===== v51 fullscreen launch gate removed in v62 =====
+// The title menu remains usable without a modal fullscreen gate.
 
 // ===== v52 prototype launcher =====
 (function(){

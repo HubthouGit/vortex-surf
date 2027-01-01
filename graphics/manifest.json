@@ -1,0 +1,414 @@
+{
+  "project": "Vortex Surf: Tunnel Rush",
+  "graphics_batch": "full graphics workstream",
+  "source_asset_count": 20,
+  "new_key_art_count": 10,
+  "derived_track_card_count": 12,
+  "entries": [
+    {
+      "category": "ship",
+      "title": "Apex Razor",
+      "path": "assets/ship-apex-razor.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Ship portrait",
+      "note": "Full-resolution PNG: generated/ship-apex-razor.png"
+    },
+    {
+      "category": "ship",
+      "title": "Solar Manta",
+      "path": "assets/ship-solar-manta.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Ship portrait",
+      "note": "Full-resolution PNG: generated/ship-solar-manta.png"
+    },
+    {
+      "category": "ship",
+      "title": "Phantom Fang",
+      "path": "assets/ship-phantom-fang.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Ship portrait",
+      "note": "Full-resolution PNG: generated/ship-phantom-fang.png"
+    },
+    {
+      "category": "ship",
+      "title": "Void Reaper",
+      "path": "assets/ship-void-reaper.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Ship portrait",
+      "note": "Full-resolution PNG: generated/ship-void-reaper.png"
+    },
+    {
+      "category": "boss",
+      "title": "Cinder Maw",
+      "path": "assets/boss-cinder-maw.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-cinder-maw.png"
+    },
+    {
+      "category": "boss",
+      "title": "Void Sentry",
+      "path": "assets/boss-void-sentry.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-void-sentry.png"
+    },
+    {
+      "category": "boss",
+      "title": "Crimson Hydra",
+      "path": "assets/boss-crimson-hydra.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-crimson-hydra.png"
+    },
+    {
+      "category": "boss",
+      "title": "Solar Tyrant",
+      "path": "assets/boss-solar-tyrant.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-solar-tyrant.png"
+    },
+    {
+      "category": "boss",
+      "title": "Null Emperor",
+      "path": "assets/boss-null-emperor.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-null-emperor.png"
+    },
+    {
+      "category": "boss",
+      "title": "Horizon Warden",
+      "path": "assets/boss-horizon-warden.jpg",
+      "source": "AI-generated key art",
+      "status": "generated",
+      "usage": "Boss portrait",
+      "note": "Full-resolution PNG: generated/boss-horizon-warden.png"
+    },
+    {
+      "category": "cinematic",
+      "title": "Apex Razor \u2014 original portrait",
+      "path": "assets/css-apex-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Solar Manta \u2014 original portrait",
+      "path": "assets/css-solar-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Phantom Fang \u2014 original portrait",
+      "path": "assets/css-phantom-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Void Reaper \u2014 original portrait",
+      "path": "assets/css-reaper-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Event Horizon \u2014 original cinematic",
+      "path": "assets/css-horizon-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Horizon Warden \u2014 original cinematic",
+      "path": "assets/css-warden-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Dawn Relay \u2014 original cinematic",
+      "path": "assets/css-dawn-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "cinematic",
+      "title": "Boss encounter \u2014 original cinematic",
+      "path": "assets/css-boss-art.jpg",
+      "source": "Embedded in index.html",
+      "status": "source",
+      "usage": "Menu, story and cinematic background",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 01",
+      "path": "assets/tunnel-texture-01.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 02",
+      "path": "assets/tunnel-texture-02.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 03",
+      "path": "assets/tunnel-texture-03.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 04",
+      "path": "assets/tunnel-texture-04.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 05",
+      "path": "assets/tunnel-texture-05.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 06",
+      "path": "assets/tunnel-texture-06.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 07",
+      "path": "assets/tunnel-texture-07.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 08",
+      "path": "assets/tunnel-texture-08.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 09",
+      "path": "assets/tunnel-texture-09.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "texture",
+      "title": "Tunnel texture 10",
+      "path": "assets/tunnel-texture-10.jpg",
+      "source": "Embedded ART.tex in index.html",
+      "status": "source",
+      "usage": "Procedural tunnel material",
+      "note": ""
+    },
+    {
+      "category": "sprite",
+      "title": "Apex Razor ship sprite",
+      "path": "assets/ship-sprite.png",
+      "source": "Embedded ART in index.html",
+      "status": "source",
+      "usage": "Gameplay sprite",
+      "note": ""
+    },
+    {
+      "category": "sprite",
+      "title": "Energy orb sprite",
+      "path": "assets/orb-sprite.png",
+      "source": "Embedded ART in index.html",
+      "status": "source",
+      "usage": "Gameplay sprite",
+      "note": ""
+    },
+    {
+      "category": "track",
+      "title": "01 \u00b7 NEON NEXUS",
+      "path": "assets/track-01-neon-nexus.jpg",
+      "source": "Derived from tunnel texture 01 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #7fb6c4 / #d09a52"
+    },
+    {
+      "category": "track",
+      "title": "02 \u00b7 MAGMA CONDUIT",
+      "path": "assets/track-02-magma-conduit.jpg",
+      "source": "Derived from tunnel texture 02 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #d96a2c / #e8b45c"
+    },
+    {
+      "category": "track",
+      "title": "03 \u00b7 ORBITAL SLIPSTREAM",
+      "path": "assets/track-03-orbital-slipstream.jpg",
+      "source": "Derived from tunnel texture 03 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #8fc0d8 / #efe3c2"
+    },
+    {
+      "category": "track",
+      "title": "04 \u00b7 QUANTUM OVERDRIVE",
+      "path": "assets/track-04-quantum-overdrive.jpg",
+      "source": "Derived from tunnel texture 04 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #8d7fb8 / #d8aa5c"
+    },
+    {
+      "category": "track",
+      "title": "05 \u00b7 TOXIC REACTOR",
+      "path": "assets/track-05-toxic-reactor.jpg",
+      "source": "Derived from tunnel texture 02 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #8fae58 / #d0c46e"
+    },
+    {
+      "category": "track",
+      "title": "06 \u00b7 CRIMSON GRID",
+      "path": "assets/track-06-crimson-grid.jpg",
+      "source": "Derived from tunnel texture 01 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #bc463c / #d88a48"
+    },
+    {
+      "category": "track",
+      "title": "07 \u00b7 EMERALD RELAY",
+      "path": "assets/track-07-emerald-relay.jpg",
+      "source": "Derived from tunnel texture 03 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #62aa8a / #dfe0bd"
+    },
+    {
+      "category": "track",
+      "title": "08 \u00b7 SOLAR FLARE",
+      "path": "assets/track-08-solar-flare.jpg",
+      "source": "Derived from tunnel texture 04 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #dda04c / #f2e2b2"
+    },
+    {
+      "category": "track",
+      "title": "09 \u00b7 ABYSS PRISM",
+      "path": "assets/track-09-abyss-prism.jpg",
+      "source": "Derived from tunnel texture 02 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #7d74a8 / #b08a9d"
+    },
+    {
+      "category": "track",
+      "title": "10 \u00b7 FINAL SINGULARITY",
+      "path": "assets/track-10-final-singularity.jpg",
+      "source": "Derived from tunnel texture 04 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #9fc6d4 / #f2e8d2"
+    },
+    {
+      "category": "track",
+      "title": "11 \u00b7 EVENT HORIZON",
+      "path": "assets/track-11-event-horizon.jpg",
+      "source": "Derived from tunnel texture 04 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #b8a7ff / #ffd28a"
+    },
+    {
+      "category": "track",
+      "title": "12 \u00b7 DAWN RELAY",
+      "path": "assets/track-12-dawn-relay.jpg",
+      "source": "Derived from tunnel texture 03 and BIOMES palette",
+      "status": "derived",
+      "usage": "Track selection card",
+      "note": "Palette #62e6d8 / #ffd28a"
+    },
+    {
+      "category": "icon",
+      "title": "Vortex Surf icon \u00b7 192",
+      "path": "assets/icon-192.png",
+      "source": "New vector/raster icon set",
+      "status": "generated",
+      "usage": "PWA launcher icon",
+      "note": "any"
+    },
+    {
+      "category": "icon",
+      "title": "Vortex Surf icon \u00b7 512",
+      "path": "assets/icon-512.png",
+      "source": "New vector/raster icon set",
+      "status": "generated",
+      "usage": "PWA launcher icon",
+      "note": "any"
+    },
+    {
+      "category": "icon",
+      "title": "Vortex Surf maskable icon \u00b7 512",
+      "path": "assets/icon-maskable-512.png",
+      "source": "New vector/raster icon set",
+      "status": "generated",
+      "usage": "PWA launcher icon",
+      "note": "maskable"
+    }
+  ]
+}
